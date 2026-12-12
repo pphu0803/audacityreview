@@ -9,7 +9,7 @@ sourceUrl: https://www.currentaffairs.org/news/my-day-in-the-gig-economy
 category: Political Economy
 tags: reading,gig economy,algorithmic management,ratings,piecework,platforms,labor
 cover: /assets/ca-gig-economy-day.jpg
-excerpt: Twenty years of craft, one screwdriver, three furniture jobs, eleven hours, about $120 before expenses. Algorithmic dispatch, customer ratings, the platform's cut. The platform did not invent gig work. What it invented was a system that makes gig work measurable and capitalizable.
+excerpt: Nearly three decades of craft, one screwdriver, three furniture jobs, eleven hours, about $120 before expenses. Algorithmic dispatch, customer ratings, the platform's cut. The platform did not invent gig work. What it invented was a system that makes gig work measurable and capitalizable.
 ---
 
 ## A Craftsman, After the Job Disappeared
@@ -40,11 +40,11 @@ Freelancers always took odd jobs, but that was a relatively autonomous relation:
 
 The platform dismantles all of it and fills the vacuum with intermediation.
 
-It takes three things. **First, the customers.** The customers belong to the platform, not to you. You take jobs on Handy; you never know who the next client will be, and you cannot save this client's number to work around the platform. That gets you deactivated. **Second, the payment.** Money moves from client to platform to you; the commission and settlement rules are set by the platform alone. **Third, the reputation.** This is the cruelest. Twenty years of craft, twenty years of word-of-mouth, compressed on the platform into a five-star rating, delivered by a customer who often does not understand the trade at all.
+It takes three things. **First, the customers.** The customers belong to the platform, not to you. You take jobs on Handy; you never know who the next client will be, and you cannot save this client's number to work around the platform. That gets you deactivated. **Second, the payment.** Money moves from client to platform to you; the commission and settlement rules are set by the platform alone. **Third, the reputation.** This is the cruelest. Nearly three decades of craft, decades of word-of-mouth, compressed on the platform into a five-star rating, delivered by a customer who often does not understand the trade at all.
 
 One of McMahon's lines deserves to be copied out whole:
 
-> Twenty years of experience, compressed into a star rating from someone who does not understand the work.
+> Decades of experience, compressed into a star rating from someone who does not understand the work.
 
 Your entire professional capital becomes a single number. The algorithm uses that number to decide which jobs you see, how many you get, how visible you are. You no longer speak with your craft. You speak with a digit, and the judge of the digit is someone who met you for the first time an hour ago.
 
@@ -74,7 +74,7 @@ When the series' lead essay, "Power in the Architecture," argues that deployment
 
 This is also why the series treats deployment as one of the hinges of design correction. A platform's essence is not technical; it is property plus power: who defines the rating, who sets the commission, who decides the dispatch. The answers determine what a craftsman's eleven hours are worth.
 
-Twenty years of craft, eleven hours, a hundred and twenty dollars. The algorithm did not invent gig work, but it invented an arithmetic that keeps driving gig prices down. The value of McMahon's essay is that he gives that arithmetic a name and a face.
+Nearly three decades of craft, eleven hours, a hundred and twenty dollars. The algorithm did not invent gig work, but it invented an arithmetic that keeps driving gig prices down. The value of McMahon's essay is that he gives that arithmetic a name and a face.
 
 ---
 

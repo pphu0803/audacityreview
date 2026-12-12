@@ -3,8 +3,8 @@ title: Censorship Without a Censor: The Death of The Canary and the Grammar of P
 date: 2026-10-23
 order: 22
 author: Liutao Hu
-category: 评论
-tags: commentary, free speech, debanking, property, infrastructure, political economy, media
+category: Commentary
+tags: essay, commentary, free speech, debanking, property, infrastructure, political economy, media
 cover: /assets/essay-censorship-without-censor.png
 excerpt: Lloyds gave no reason, and "risk appetite" is precisely the category of legitimate reason that Parliament accepts in the industry-wide account-closure statistics. A left-wing outlet that had run for eleven years has closed its doors. The most effective censorship is exactly the kind for which no one can be held responsible.
 source: Naked Capitalism, 2026-10-20

@@ -4,7 +4,7 @@ date: 2026-10-18
 order: 19
 author: Liutao Hu
 category: 评论
-tags: 评论,AI,卢德主义,劳工运动,技术资本主义,Current Affairs
+tags: 随笔,评论,AI,卢德主义,劳工运动,技术资本主义,Current Affairs
 cover: /assets/essay-symbolic-luddism.png
 excerpt: 《Current Affairs》把最严格的反AI条款之一写进了工会合同，赢得一片喝彩。但把铁锤换成自律条款的卢德主义，只是卢德主义的符号化：它砸不到任何机器，反而可能把自己变成"无AI"的轻奢品牌。真正值得争的是算法的所有权和收益权，而不是一本杂志的道德洁癖。
 source: Current Affairs, 2026-10-15

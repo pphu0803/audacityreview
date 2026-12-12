@@ -2,7 +2,7 @@
 
 ## What We Do
 
-- **Readings**: We select incisive articles on politics, economy, society, and philosophy from publications such as *New Left Review*, *Monthly Review*, and the *London Review of Books*, presenting them to a Chinese-reading audience through deep readings rather than literal translation.
+- **Readings**: We select incisive articles on politics, economy, society, and philosophy from publications such as *New Left Review*, *Monthly Review*, and *Current Affairs*, presenting them in both Chinese and English through deep readings rather than literal translation.
 - **Essays**: Essays by our editor and invited authors. Plainly stated, not pretending to be "neutral."
 - **Thought Experiment**: Long-form, continuous thought experiments, formally arguing questions of politics, economy, society, and philosophy. Longer in form, complete in argument, and often presented as a series.
 

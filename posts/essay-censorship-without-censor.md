@@ -4,7 +4,7 @@ date: 2026-10-23
 order: 22
 author: Liutao Hu
 category: 评论
-tags: 评论,言论自由,去银行化,产权,基础设施,政治经济学,媒体
+tags: 随笔,评论,言论自由,去银行化,产权,基础设施,政治经济学,媒体
 cover: /assets/essay-censorship-without-censor.png
 excerpt: 劳埃德银行没有给出任何理由。而在议会复核过的全行业关户统计里，"风险偏好"本身就列为一条理由。一家办了十一年的左翼媒体就此关门。最有效的审查，恰恰是那种你找不到人负责的审查。
 source: Naked Capitalism, 2026-10-20

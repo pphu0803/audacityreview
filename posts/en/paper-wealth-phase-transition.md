@@ -6,7 +6,7 @@ author: Liutao Hu
 category: Political Philosophy
 tags: thought-experiment,philosophy,inequality,rawls,property-rights,rent-seeking,institutional-capture
 cover: /assets/paper-wealth-phase-transition.png
-excerpt: A person's stomach is only so big, their sleep only so long. Once wealth crosses a certain threshold, it is no longer something they live within but something that constrains what others can do. The three essays in this series argue why this phase-transition line exists and why holding excess wealth beyond it forfeits moral protection: a diagnosis only, with no prescription.
+excerpt: A person's stomach is only so big, their sleep only so long. Once wealth crosses a certain threshold, it is no longer something they live within but something that constrains what others can do. As the first essay in the trilogy, this piece argues why this phase-transition line exists and why holding excess wealth beyond it forfeits moral protection: a diagnosis only, with no prescription.
 series: Wealth Phase Transition Trilogy
 seriesOrder: 1
 ---
@@ -307,7 +307,7 @@ Rawls's "reciprocity" requires that participants in a system of social cooperati
 
 **Second layer: The resource scarcity argument, challenging "harmless holding"**. Another of Nozick's presuppositions is: the act of holding itself does not harm others; only "taking" harms. But mainstream economics acknowledges that resources are scarce. The financial wealth held by excessive holders is a claim on real resources (as argued in Section V). When these claims are excessively held, the corresponding real resources are locked into serving the (already saturated) consumption needs and (rent-seeking) power needs of excessive holders, and cannot be allocated to more pressing uses, including the subsistence of the bottom.
 
-The logical chain of "holding as occupation" is: financial claims → control over the allocation direction of real resources. Real resources are directed toward low-marginal-utility uses (the already-saturated needs of excessive holders) rather than high-marginal-utility uses (the subsistence needs of the bottom). This harms the welfare of the bottom. This chain shows that holding is a substantive intervention in the allocation of scarce resources, not a "harmless neutral state". Nozick's presupposition of "harmless holding" holds in a world of abundant resources, but not in the reality of scarce resources.
+The logical chain of "holding as occupation" is: financial claims → control over the allocation direction of real resources. Real resources are locked into the already-saturated demands and rent-seeking control of excessive holders rather than securing the basic subsistence rights of the bottom. This chain shows that holding is a substantive intervention in the allocation of scarce resources, not a "harmless neutral state". Nozick's presupposition of "harmless holding" holds in a world of abundant resources, but not in the reality of scarce resources.
 
 **Third layer: The historical injustice argument, shaking "just transfer"**. Nozick himself acknowledges: if past acquisitions or transfers contained injustice, then the principle of rectification requires correction. But he did not develop this principle. In reality, large-scale wealth concentration is almost always embedded in the causal chains of historical injustice: colonial plunder, slavery, asymmetrical trade rules, political patronage. Even if a given generation of holders acquired and transferred their holdings in ways that appear "just," the value of their holdings still partly derives from the unjust acquisitions of previous generations.
 
@@ -382,46 +382,4 @@ The stance requires clarification, to avoid two misreadings. The first misreadin
 
 When excessive holdings coexist with subsistence deprivation, existing property right protections have already lost their moral legitimacy. A society that recognizes the right to subsistence as a basic right has a moral obligation to seek and implement correction, but "what to seek" and "how to implement" are questions left to practical wisdom and further research. This is justice, not charity.
 
----
-
-## IX. From Diagnosis to Action: Structural Change and the Necessity of Solidarity
-
-### 9.1 The Dead End of Individual Reclaiming
-
-The preceding eight chapters have completed the diagnosis. An unavoidable follow-up question is: what should the deprived do?
-
-The most direct answer is: reclaim from excessive wealth the resources necessary for survival. Within the logic of the paper, this answer seems to have legitimacy: if excessive wealth has lost its moral protection, then reclaiming it is not equivalent to theft. But this answer is wrong.
-
-The error is not in the logic. In logic, if the property right claim of excessive holdings has lost its moral protection, reclaiming it indeed cannot be morally equated with theft of ordinary property. The error is in practice: a person struggling at the subsistence line will not conduct proportionality calculations and precise target identification before acting. Individual reclaiming in practice is highly likely to degenerate into general robbery and violence. This is less a slippery slope than an endogenous consequence of the mechanism. Plunder possesses no legitimacy. It does not change the structure; it merely redistributes a bit of resource within an unjust structure, while the structure itself remains unmoved. Anarchism is not a solution either: in a world without order, the most violent person wins, not the most just.
-
-Individual reclaiming is a dead end. Its existence precisely proves: the nature of the problem does not permit a solution at the individual level.
-
-### 9.2 A Structural Disease Requires a Structural Remedy
-
-The paper has repeatedly argued one thing from Section II through Section V: the injustice is institutional. Excessive holders distort rules through institutional capture; the deprived cannot correct it through institutional channels. The institutional order systematically permits excessive accumulation while systematically allowing subsistence deprivation. The disease is in the structure; the surgery cannot be performed at the individual level.
-
-This means: the correct way out lies in changing the institution structurally.
-
-But here there is a brutal asymmetry: excessive holders have the resources, the capacity, and the motive to maintain the existing structure. Those struggling at the subsistence line, by their own strength, have neither the resources nor the capacity to change the structure. Individual deprived persons are dispersed, isolated, and exhausted from surviving. They devote all their daily energy to not dying, with no surplus to organize, to strategize, to change the rules. And the rules are precisely rewritten in the gaps when they have no time to participate.
-
-This asymmetry is not accidental; it is part of the structure. One of the strategies of institutional capture is to ensure that the deprived are forever in a state of "too busy surviving to resist". A person who works fourteen hours a day just to barely support a family has no time to study tax loopholes, organize a community, or participate in politics. Structural oppression deprives the oppressed of resources and of the time and energy to resist oppression.
-
-### 9.3 Solidarity: The Most Fundamental Lever
-
-Individuals cannot change the structure. But individuals are not isolated: those struggling at the subsistence line number in the millions. Dispersed, they are powerless; but if they unite, they constitute the force within the structure capable of countering the institutional capture of excessive holders.
-
-This is the necessity of solidarity: a logical necessity rather than a moral appeal. In a system that has structurally deprived individuals of the capacity to resist, the only possible lever is collective action. One person cannot refuse an unjust rule; one million can. One person cannot make the institution respond; a social movement can.
-
-The Marxist tradition provides the clearest formulation of this logic. The core insight of class struggle theory is not the vulgarization that "the rich are bad, the poor are good". Its true insight is: in an unequal institutional structure, the collective action of the oppressed is the only historical mechanism for changing the structure. Not because collective action is always correct, but because structurally, no other force can counter the self-reinforcing cycle of institutional capture. Capital concentration → institutional capture → rule distortion → further capital concentration. This cycle has only one breakpoint: the oppressed intervening in the political process with collective force, compelling the structure to change.
-
-In *Rebellion Theory* (叛乱論), 長崎浩 liberates "rebellion" from the framework of traditional revolutionary movement history, regarding it as a form of action in which the masses themselves break the existing order. Rebellion is neither a planned revolution with a detailed blueprint nor a historical decision made by a vanguard party on behalf of the people. It is the people themselves (after long endurance has reached its limit) breaking the structure that binds them in a collective, direct manner. 長崎浩's insight is: the legitimacy of rebellion derives from the oppressiveness of the structure itself, not from authorization by any theoretical system. When a structure systematically deprives people of subsistence and dignity, breaking it requires no external justification; oppression itself is the justification.
-
-### 9.4 This Is Not Persuasion, It Is Taking a Stand
-
-I am fully aware that, writing to this point, the paper has moved from internal critique of the mainstream framework to a place it cannot contain. The preceding eight chapters completed the diagnosis in the language of Rawls, public choice theory, and innovation economics. Those tools were sharp enough to cut open the question of "whether excessive holdings are just". But when it comes to "what to do," those tools fall silent. The liberal theory of action is individual rational choice and institutional reform. When individual action does not work and the channels of institutional reform are blocked, liberalism has nothing more to say.
-
-The Marxist tradition takes over from here. This is not because it is more "correct" (in the epistemological sense, no tradition can claim absolute correctness). It does so because in historical experience, it is one of the most systematic traditions in developing the proposition of "how the oppressed change the structure through collective action". Class struggle, solidarity, collective action: these concepts are theoretical expressions of the logic that "a structural disease requires a structural remedy, and a structural remedy requires collective hands to administer," rather than ornamental slogans.
-
-I am also clear that this section will not persuade anyone who does not already agree. Those who agree (those who already feel structural oppression) do not need this section to tell them that solidarity is necessary; their life experience has already taught them. Those who do not agree (those who benefit from the existing structure or believe the existing structure can self-correct) will never be persuaded by this section, because they do not believe the structure needs to change.
-
-The function of this section is taking a stand, not persuasion. What it says is: if you have followed the logic of the paper to this point (acknowledging the injustice of excessive holdings, acknowledging the blockage of institutional channels, acknowledging the dead end of individual reclaiming). Then you should not pretend that all of this has no implications for action for the deprived. The endpoint of the logic is here. Changing the structure requires solidarity, solidarity requires organization, organization requires action. A paper cannot accomplish this work, but it can at least honestly point to it.
+The diagnosis stops here. Yet once the diagnosis holds, a sharper question becomes unavoidable: when institutional channels are deeply captured, how are the deprived to act? That is the question confronted in the next essay, *The Legitimacy of Reclaiming and the Necessity of Solidarity*.

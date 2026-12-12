@@ -4,7 +4,7 @@ date: 2026-08-21
 order: 1
 author: Liutao Hu
 category: Thought
-tags: thought experiment,AI,political economy,class,technical design,RLHF,compute,local deployment,Lucas Plan
+tags: thought-experiment,AI,political economy,class,technical design,RLHF,compute,local deployment,Lucas Plan
 cover: /assets/original-architecture-of-power.jpg
 excerpt: Jacobin says AI is a weapon of class war from above, and nationalization cannot save it. That claim unsettles every proposal that amounts to "just change the owner." But the conclusion implied, refusing AI, is equally suspect. Power lies not only in the owners' hands, but in the architecture itself. The question was never whether it is owned, but who designs it.
 ---

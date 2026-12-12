@@ -4,7 +4,7 @@ date: 2026-10-18
 order: 19
 author: Liutao Hu
 category: Tech & Society
-tags: Essay,AI,Luddism,Labor Movement,Techno-Capitalism,Current Affairs
+tags: essay,AI,Luddism,Labor Movement,Techno-Capitalism,Current Affairs
 cover: /assets/essay-symbolic-luddism.png
 excerpt: Current Affairs has written one of the strictest anti-AI clauses in publishing into its union contract, to widespread applause. But a Luddism that swaps the hammer for self-restraint clauses is Luddism turned symbol: it smashes no machines, and may well end up as a boutique "AI-free" brand. What is actually worth fighting for is ownership of the algorithms and of the returns they generate, not the moral hygiene of a single magazine.
 source: Current Affairs, 2026-10-15

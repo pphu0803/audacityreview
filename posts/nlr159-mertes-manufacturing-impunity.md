@@ -1,7 +1,7 @@
 ---
 title: 反恐战争是一栋永久建筑
 date: 2026-07-14
-author: Tom Mertens（汤姆·梅尔特斯）
+author: Tom Mertes（汤姆·梅尔特斯）
 translator: 编者
 source: New Left Review 159, 2026
 sourceUrl: https://newleftreview.org
